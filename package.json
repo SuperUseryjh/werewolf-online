@@ -6,6 +6,12 @@
     "dev": "tsx server.ts",
     "build": "next build",
     "start": "tsx server.ts",
+    "deploy": "pm2 start ecosystem.config.js",
+    "deploy:stop": "pm2 stop werewolf-online",
+    "deploy:restart": "pm2 restart werewolf-online",
+    "deploy:logs": "pm2 logs werewolf-online",
+    "deploy:status": "pm2 status",
+    "deploy:delete": "pm2 delete werewolf-online",
     "lint": "eslint .",
     "clean": "next clean"
   },
