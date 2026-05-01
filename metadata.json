@@ -1,6 +1,0 @@
-{
-  "name": "Werewolf Online",
-  "description": "A real-time multiplayer Werewolf game built with Node.js, Express, and Socket.io.",
-  "requestFramePermissions": [],
-  "majorCapabilities": []
-}

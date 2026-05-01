@@ -16,6 +16,7 @@
     "clean": "next clean"
   },
   "dependencies": {
+    "pm2": "latest",
     "@hookform/resolvers": "^5.2.1",
     "autoprefixer": "^10.4.21",
     "better-sqlite3": "^12.9.0",
